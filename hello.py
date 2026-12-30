@@ -1,2 +1,2 @@
-print("Welcome to GitHub!")
+print("Let us practice Github!")
 print()
